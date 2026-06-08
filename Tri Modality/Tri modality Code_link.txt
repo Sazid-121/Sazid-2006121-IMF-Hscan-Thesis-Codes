@@ -1,0 +1,8 @@
+Trimodal code was directly taken from the paper code which can be accessed through this GitHub links.
+
+
+https://github.com/Soumikshanto/Enhancing-B-mode-based-breast-cancer-diagnosis-via-cross-attention-fusion-of-H-scan-and-Nakagami
+
+
+
+https://github.com/DSP-Research-Lab/Enhancing-B-mode-based-breast-cancer-diagnosis-via-cross-attention-fusion-of-H-scan-and-Nakagami
